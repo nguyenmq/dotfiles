@@ -38,18 +38,18 @@
     mouse_middle_click = do_action
 
 [urgency_low]
-    background = "{{black_almost}}"
-    foreground = "{{gray_light}}"
+    background = "{{surface_black}}"
+    foreground = "{{surface_white}}"
     timeout = 20
 
 [urgency_normal]
-    background = "{{black_almost}}"
-    foreground = "{{gray_light}}"
+    background = "{{surface_black}}"
+    foreground = "{{surface_white}}"
     timeout = 15
 
 [urgency_critical]
-    background = "{{lavender}}"
-    foreground = "{{gray_light}}"
+    background = "{{surface_two}}"
+    foreground = "{{surface_black}}"
     timeout = 0
 
 [solaar]
