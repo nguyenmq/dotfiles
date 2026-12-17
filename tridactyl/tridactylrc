@@ -186,6 +186,8 @@ bind E tabprev
 bind ya hint -y
 unbindurl ^https://mail.google.com.* j
 unbindurl ^https://mail.google.com.* k
+unbindurl ^https://outlook.cloud.microsoft.* j
+unbindurl ^https://outlook.cloud.microsoft.* k
 
 " Removed settings
 setnull searchurls.googlelucky
