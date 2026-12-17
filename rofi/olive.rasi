@@ -2,7 +2,7 @@
     font:                       "{{rofi_font_family}} {{rofi_font_size}}";
     background-color:           {{surface_black}};
     text-color:                 {{surface_white}};
-    selbg:                      {{highlight_one}};
+    selbg:                      {{highlight_two}};
     actbg:                      {{surface_one}};
     urgbg:                      {{red}};
     winfg:                      {{surface_white}};
