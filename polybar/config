@@ -1,8 +1,8 @@
 [colors]
-focused_foreground = {{white}}
+focused_foreground = {{white_almost}}
 unfocused_foreground = {{gray_dark}}
 module_background = {{surface_one}}
-module_foreground = {{white}}
+module_foreground = {{surface_white}}
 
 [bar/base]
 background = {{surface_one}}
@@ -50,13 +50,13 @@ ws-icon-9 = "10:10;󰽽"
 ws-icon-default = 󱗜
 
 label-mode-padding = 2
-label-mode-foreground = {{white}}
+label-mode-foreground = {{surface_white}}
 label-mode-background = {{highlight_two}}
 
 ; focused = Active workspace on focused monitor
 label-focused = %index%
-label-focused-foreground = {{white}}
-label-focused-background = {{highlight_one}}
+label-focused-foreground = {{surface_white}}
+label-focused-background = {{highlight_two}}
 label-focused-underline = ${colors.focused_foreground}
 label-focused-padding = ${self.label-mode-padding}
 
@@ -201,7 +201,7 @@ type = internal/tray
 tray-size = 100%
 tray-padding = 2px
 tray-background = ${colors.module_background}
-tray-foreground = {{white}}
+tray-foreground = {{white_almost}}
 format-background = ${colors.module_background}
 
 [settings]
