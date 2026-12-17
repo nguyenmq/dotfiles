@@ -44,7 +44,7 @@ function ks() {
         fusermount -u "$mountpoint"
     fi
 
-    for pid in $(pidof ssh); do
+    for pid in $(pgrep -u "$USER" "ssh$"); do
         echo "killing $pid"
         kill "$pid"
     done
