@@ -7,6 +7,25 @@ function count_lsp_clients()
     return count
 end
 
+-- Implement a custom picker that allows a wider column for ctag symbols
+function wide_ctags_entry_maker(opts, tag_width)
+    local entry_display = require('telescope.pickers.entry_display')
+    local base = require('telescope.make_entry').gen_from_ctags(opts)
+    local displayer = entry_display.create {
+        separator = " │ ",
+        items = { { width = tag_width }, { remaining = true } },
+    }
+    return function(line)
+        local entry = base(line)
+        if entry then
+            entry.display = function(e)
+                return displayer { e.tag, opts.show_line and e.scode or nil }
+            end
+        end
+        return entry
+    end
+end
+
 return {
     'nvim-telescope/telescope.nvim',
     name = 'telescope',
@@ -58,7 +77,6 @@ return {
                 },
                 current_buffer_tags = {
                     only_sort_tags = true,
-                    fname_width = 50,
                     ctags_file = tags_file,
                 },
                 diagnostics = {
@@ -95,7 +113,10 @@ return {
                 -- run ctags on the current buffer to get an updated tags file if no lsp client
                 local filename = vim.fn.expand('%:p')
                 os.execute('ctags -o ' .. tags_file .. ' ' .. filename)
-                builtin.current_buffer_tags()
+                local opts = { bufnr = vim.api.nvim_get_current_buf(), path_display = "hidden" }
+                builtin.current_buffer_tags(vim.tbl_extend("force", opts, {
+                    entry_maker = wide_ctags_entry_maker(opts, 80),
+                }))
             end
         end)
         vim.keymap.set('n', '<leader>dd', function() builtin.diagnostics({bufnr = 0, severity = "error"}) end)
