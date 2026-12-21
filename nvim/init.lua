@@ -7,6 +7,9 @@ require("keymaps")
 -- import custom commands
 require("commands")
 
+-- import autocommands
+require("autocmds")
+
 -- load lazy package manager
 require("config.lazy")
 
