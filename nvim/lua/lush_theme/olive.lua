@@ -274,7 +274,7 @@ local theme = lush(function(injected_functions)
     RenderMarkdownUnchecked    { fg = blue_light },
     RenderMarkdownChecked      { RenderMarkdownUnchecked },
     RenderMarkdownBullet       { fg = blue_dark },
-    RenderMarkdownCode         { fg = lavender, bg = gray_lighter },
+    RenderMarkdownCode         { fg = blue_dark, bg = gray_lighter },
     RenderMarkdownCodeInline   { RenderMarkdownCode },
     RenderMarkdownDash         { fg = gray_darker },
     RenderMarkdownH1Bg         { fg = green, bg = highlight_two.lighten(85) },
