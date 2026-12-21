@@ -66,10 +66,6 @@ bindsym $mod+Control+m exec "${HOME}/.dotfiles/polybar/notifications.sh --toggle
 bindsym $mod+c exec "${HOME}/.dotfiles/polybar/notifications.sh --clear"
 bindsym $mod+Control+c exec "dunstctl history-pop"
 
-# open browser
-bindsym $mod+o exec "{{default_browser}}"
-bindsym $mod+Control+o exec "{{alternate_browser}}"
-
 # control mediaplayers
 bindsym $mod+backslash exec "playerctl play-pause"
 bindsym $mod+Control+backslash exec "playerctl play-pause --player=mpd"
@@ -94,8 +90,8 @@ bindsym $mod+bracketleft exec "/usr/bin/flameshot gui"
 
 # change focus
 bindsym $mod+h focus left
-bindsym $mod+j focus down
-bindsym $mod+k focus up
+bindsym $mod+j workspace next_on_output
+bindsym $mod+k workspace prev_on_output
 bindsym $mod+l focus right
 
 # alternatively, you can use the cursor keys:
@@ -119,9 +115,9 @@ bindsym $mod+Control+Down move down
 bindsym $mod+Control+Up move up
 bindsym $mod+Control+Right move right
 
-bindsym $mod+n workspace next
+bindsym $mod+n focus output next
 bindsym $mod+Tab workspace next
-bindsym $mod+p workspace prev
+bindsym $mod+p focus output prev
 
 # enter fullscreen mode for the focused container
 bindsym $mod+f fullscreen toggle
@@ -137,7 +133,7 @@ bindsym $mod+Control+n focus mode_toggle
 
 # disable mouse warping
 focus_follows_mouse no
-mouse_warping none
+mouse_warping output
 focus_on_window_activation none
 
 # switch to workspace
@@ -151,6 +147,9 @@ bindsym $mod+7 workspace number $WS7
 bindsym $mod+8 workspace number $WS8
 bindsym $mod+9 workspace number $WS9
 bindsym $mod+0 workspace number $WS10
+
+bindsym $mod+o workspace number $WS6
+bindsym $mod+semicolon workspace number $WS2
 
 # move focused container to workspace
 bindsym $mod+Control+1 move container to workspace number $WS1
@@ -234,5 +233,4 @@ exec "unclutter --fork --timeout 3"
 exec "/usr/bin/nm-applet"
 exec "/usr/bin/solaar --window hide --battery-icons symbolic"
 exec "/usr/bin/xss-lock -- {{i3_locker}}"
-bindsym $mod+semicolon [class="Alacritty"] scratchpad show
 {{i3_additional_execs}}
