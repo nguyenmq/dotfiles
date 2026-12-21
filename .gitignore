@@ -6,5 +6,6 @@ vim/spell
 .dotter/cache.toml
 .dotter/cache
 .dotter/monitors*.toml
+.dotter/monitors.conf
 .rgignore
 nvim/lua/local_extensions.lua
