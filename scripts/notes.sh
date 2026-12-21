@@ -123,7 +123,7 @@ list_collection() {
 
     for dir in "$base"/*/; do
         [[ -d "$dir" ]] || continue
-        newest=$(find "$dir" -type f -printf '%T@\n' | sort -rn | head -1)
+        newest=$(find "$dir" -maxdepth 1 \( -name workspaces -o -name '.?*'  \) -prune -o -type f -printf '%T@\n' | sort -rn | head -1)
         echo "${newest:-0} $(basename "$dir")"
     done | sort -n | cut -d' ' -f2-
 }
@@ -134,7 +134,7 @@ list_files() {
     local dir
     dir="$1"
 
-    find "$dir" -type f -printf '%T@ %P\n' | sort -n | cut -d' ' -f2-
+    find "$dir" -maxdepth 2 \( -name workspaces -o -name '.?*'  \) -prune -o -type f -printf '%T@ %P\n' | sort -n | cut -d' ' -f2-
 }
 
 cmd_open_note() {
