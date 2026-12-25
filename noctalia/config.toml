@@ -1,0 +1,13 @@
+[theme]
+mode = "light"
+shell_mode = "follow"
+source = "custom"
+custom_palette = "olive"
+
+[shell.launcher.dmenu.entry.audio]
+command = "{{command_output  "echo -n $HOME"}}/.dotfiles/scripts/choose-audio-sink.sh"
+label = "Audio Sink"
+prefix = "aud"
+glyph = "device-speaker"
+global = false
+exec = "{{command_output  "echo -n $HOME"}}/.dotfiles/scripts/choose-audio-sink.sh {selection}"

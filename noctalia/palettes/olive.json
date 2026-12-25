@@ -1,0 +1,94 @@
+{
+  "dark": {
+    "mPrimary": "#ffffff",
+    "mOnPrimary": "#1b1b1b",
+    "mSecondary": "#c6c6c6",
+    "mOnSecondary": "#1b1b1b",
+    "mTertiary": "#e2e2e2",
+    "mOnTertiary": "#1b1b1b",
+    "mError": "#ffb4ab",
+    "mOnError": "#690005",
+    "mSurface": "#131313",
+    "mOnSurface": "#e2e2e2",
+    "mSurfaceVariant": "#1f1f1f",
+    "mOnSurfaceVariant": "#c6c6c6",
+    "mOutline": "#474747",
+    "mShadow": "#000000",
+    "mHover": "#e2e2e2",
+    "mOnHover": "#1b1b1b",
+    "terminal": {
+      "normal": {
+        "black": "#474747",
+        "red": "#ffb4ab",
+        "green": "#ffffff",
+        "yellow": "#c6c6c6",
+        "blue": "#e2e2e2",
+        "magenta": "#7d7d7d",
+        "cyan": "#ababab",
+        "white": "#e2e2e2"
+      },
+      "bright": {
+        "black": "#919191",
+        "red": "#ffb4ab",
+        "green": "#ffffff",
+        "yellow": "#c6c6c6",
+        "blue": "#e2e2e2",
+        "magenta": "#7d7d7d",
+        "cyan": "#ababab",
+        "white": "#e2e2e2"
+      },
+      "foreground": "#e2e2e2",
+      "background": "#131313",
+      "cursor": "#e2e2e2",
+      "cursorText": "#131313",
+      "selectionFg": "#c6c6c6",
+      "selectionBg": "#474747"
+    }
+  },
+  "light": {
+    "mPrimary": "{{highlight_one}}",
+    "mOnPrimary": "{{surface_white}}",
+    "mSecondary": "{{highlight_two}}",
+    "mOnSecondary": "{{surface_white}}",
+    "mTertiary": "{{surface_one}}",
+    "mOnTertiary": "{{surface_white}}",
+    "mError": "{{red}}",
+    "mOnError": "{{surface_white}}",
+    "mSurface": "{{surface_white}}",
+    "mOnSurface": "{{black_almost}}",
+    "mSurfaceVariant": "{{gray_lighter}}",
+    "mOnSurfaceVariant": "{{black_almost}}",
+    "mOutline": "{{gray_dark}}",
+    "mShadow": "{{black_almost}}",
+    "mHover": "{{highlight_two}}",
+    "mOnHover": "{{surface_white}}",
+    "terminal": {
+      "normal": {
+        "black": "{{black_almost}}",
+        "red": "{{red}}",
+        "green": "{{green}}",
+        "yellow": "{{yellow}}",
+        "blue": "{{blue}}",
+        "magenta": "{{magenta}}",
+        "cyan": "{{lavender}}",
+        "white": "{{gray_dark}}"
+      },
+      "bright": {
+        "black": "{{black_almost}}",
+        "red": "{{red}}",
+        "green": "{{green}}",
+        "yellow": "{{yellow}}",
+        "blue": "{{blue}}",
+        "magenta": "{{magenta}}",
+        "cyan": "{{lavender}}",
+        "white": "{{gray_dark}}"
+      },
+      "foreground": "{{surface_white}}",
+      "background": "{{black_almost}}",
+      "cursor": "{{black_almost}}",
+      "cursorText": "{{surface_white}}",
+      "selectionFg": "{{black_almost}}",
+      "selectionBg": "{{yellow_light}}"
+    }
+  }
+}
