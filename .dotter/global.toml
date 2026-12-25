@@ -182,9 +182,6 @@ flameshot_save_path = ""
 [xconfig.files]
 "xconfig/user-dirs.dirs" = "~/.config/user-dirs.dirs"
 
-[niri.files]
-"niri/config.kdl" = "~/.config/niri/config.kdl"
-
 [noctalia.files]
 "noctalia/config.toml" = "~/.config/noctalia/config.toml"
 "noctalia/palettes/olive.json" = "~/.config/noctalia/palettes/olive.json"
