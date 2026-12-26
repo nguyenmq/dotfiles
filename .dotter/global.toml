@@ -7,9 +7,6 @@ default_browser = "/usr/bin/firefox"
 default_terminal_with_session = "alacritty --command ${HOME}/.dotfiles/scripts/tmux_start.sh"
 default_terminal = "alacritty"
 
-[terminal]
-depends = ["vim"]
-
 [terminal.files]
 "bash/bashrc" = "~/.bashrc"
 "bash/bashrc.func" = "~/.bashrc.func"
